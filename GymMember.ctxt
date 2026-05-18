@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=GymMember
+comment0.text=\r\n\ Abstract\ class\ representing\ a\ gym\ member.\r\n\ This\ class\ contains\ common\ properties\ and\ behaviors\ shared\ by\ all\ types\ of\ gym\ members.\r\n
+comment1.params=id\ name\ location\ phone\ email\ gender\ DOB\ membershipStartDate\ attendance\ loyaltyPoints\ activeStatus
+comment1.target=GymMember(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ int,\ double,\ boolean)
+comment1.text=\r\n\ Constructs\ a\ GymMember\ with\ the\ specified\ details.\r\n\r\n\ @param\ id\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ ID\r\n\ @param\ name\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ name\r\n\ @param\ location\ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ location\r\n\ @param\ phone\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ phone\ number\r\n\ @param\ email\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ email\ address\r\n\ @param\ gender\ \ \ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ gender\r\n\ @param\ DOB\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ the\ member's\ date\ of\ birth\r\n\ @param\ membershipStartDate\ the\ date\ the\ membership\ started\r\n\ @param\ attendance\ \ \ \ \ \ \ \ \ \ the\ number\ of\ times\ the\ member\ has\ attended\r\n\ @param\ loyaltyPoints\ \ \ \ \ \ \ the\ loyalty\ points\ accumulated\r\n\ @param\ activeStatus\ \ \ \ \ \ \ \ whether\ the\ membership\ is\ currently\ active\r\n
+comment2.params=
+comment2.target=void\ activateMember()
+comment3.params=
+comment3.target=void\ deactivateMember()
+comment4.params=
+comment4.target=boolean\ isActive()
+comment5.params=
+comment5.target=void\ recordAttendance()
+comment6.params=
+comment6.target=void\ resetMember()
+comment7.params=
+comment7.target=java.lang.String\ getName()
+comment8.params=
+comment8.target=int\ getId()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

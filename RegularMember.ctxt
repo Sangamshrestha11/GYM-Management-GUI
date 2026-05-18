@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=RegularMember
+comment1.params=id\ name\ location\ phone\ email\ gender\ DOB\ membershipStartDate\ referralSource
+comment1.target=RegularMember(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=void\ markAttendance()
+comment3.params=
+comment3.target=void\ checkUpgradeEligibility()
+comment4.params=plan
+comment4.target=double\ getPlanPrice(java.lang.String)
+comment5.params=newPlan
+comment5.target=java.lang.String\ upgradePlan(java.lang.String)
+comment6.params=
+comment6.target=void\ revertToOriginalState()
+comment7.params=removalReason
+comment7.target=void\ revertRegularMember(java.lang.String)
+comment7.text=\r\n\ This\ function\ allows\ the\ member\ to\ revert\ back\ to\ basic\ plan\ if\ not\ eligible\ for\ upgrade\r\n
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9
